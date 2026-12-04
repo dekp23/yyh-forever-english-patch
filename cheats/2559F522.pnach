@@ -1,0 +1,10 @@
+gametitle=Yu Yu Hakusho Forever (SLPS-25499) [YYH Forever Redux]
+// For the Redux ISO (Translation + Unlock All built in). ELF CRC 2559F522.
+// Unlock All is part of the game executable on this disc; no cheat needed.
+
+[Redux\Widescreen 16:9]
+author=YYH Forever Redux
+description=16:9 widescreen. Set PCSX2 aspect ratio to 16:9. 2D menus, text and HUD keep their original proportions; full-screen 2D backgrounds fill the screen.
+patch=1,EE,00412e88,word,3c033f06
+patch=1,EE,00412e8c,word,34646666
+patch=1,EE,0070a600,word,00000001
